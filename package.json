@@ -1,0 +1,11 @@
+{
+  "name": "sme-depot-pointage",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "xlsx": "^0.18.5",
+    "jszip": "^3.10.1"
+  }
+}
